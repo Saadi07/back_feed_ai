@@ -1,0 +1,64 @@
+{
+	"info": {
+		"_postman_id": "a7adf58f-1b56-4f2d-b87a-b82536f7ead5",
+		"name": "Backfeed Ai",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "13039123"
+	},
+	"item": [
+		{
+			"name": "Auth",
+			"item": [
+				{
+					"name": "Company-SignUp",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"company_name\":\"ABC\",\n    \"email\":\"test_company@gmail.com\",\n    \"password\":\"123456\",\n    \"industry_type\": \"IT\",\n    \"employees_strength\": \"Mid\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:8000/auth/register_company",
+							"host": [
+								"localhost"
+							],
+							"port": "8000",
+							"path": [
+								"auth",
+								"register_company"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "login",
+					"request": {
+						"method": "POST",
+						"header": []
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Company/Admin",
+			"item": [
+				{
+					"name": "Register User / HR",
+					"request": {
+						"method": "POST",
+						"header": []
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
